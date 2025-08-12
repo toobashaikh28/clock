@@ -1,0 +1,121 @@
+body {
+    background-image: url(images.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.clock{
+    border: 20px rgb(207, 203, 203) solid;
+    width: 500px;
+    height: 500px;
+    margin: 40px auto;
+    border-radius: 50%;
+    background-color: white;
+    position: relative;
+}
+
+.hour{
+    width: 100px;
+    height: 6px;
+    background: black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+
+.minute{
+    width: 4px;
+    height: 150px;
+    background: grey;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+
+.second{
+    width: 2px;
+    height: 150px;
+    background:red;
+    position: absolute;
+    top: 100px;
+    left: 50%;
+}
+
+.center{
+    position: absolute;
+    height: 12px;
+    width: 12px;
+    background: black;
+    border-radius: 50%;
+    top: 246px;
+    left: 246px;
+}
+
+
+.position{
+    position: absolute;
+    font-size: x-large;
+    font-weight: 120px;
+}
+
+.twelve {
+    top: 26px;
+    right: 241px;
+}
+
+.six {
+    bottom: 26px;
+    right: 241px;
+}
+
+.three {
+    top: 228px;
+    right: 31px;
+}
+
+.nine {
+    top: 228px;
+    left: 31px;
+}
+
+.one {
+    top: 62px;
+    right: 130px;
+}
+
+.eleven {
+    top: 62px;
+    left: 130px;
+}
+
+
+.five {
+    bottom: 62px;
+    right: 130px;
+}
+
+.seven {
+    bottom: 62px;
+    left: 130px;
+}
+
+.two {
+    top: 144px;
+    right: 58px;
+}
+
+.ten {
+    top: 144px;
+    left: 58px;
+}
+
+.four {
+    bottom: 144px;
+    right: 58px;
+}
+
+.eigth {
+    bottom: 144px;
+    left: 58px;
+}
